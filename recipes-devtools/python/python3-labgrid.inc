@@ -5,8 +5,6 @@ LIC_FILES_CHKSUM = "file://LICENSE;md5=c0e9407a08421b8c72f578433434f0bd"
 
 RDEPENDS:${PN} = " \
     coreutils \
-    libgpiod \
-    python3-ansicolors \
     python3-asyncio \
     python3-attrs \
     python3-graphviz \
@@ -16,6 +14,7 @@ RDEPENDS:${PN} = " \
     python3-jinja2 \
     python3-multiprocessing \
     python3-pexpect \
+    python3-protobuf \
     python3-pyserial \
     python3-pytest \
     python3-pyudev \
@@ -43,8 +42,6 @@ SRC_URI = " \
     "
 
 DEPENDS += "python3-setuptools-scm-native"
-DEPENDS += "python3-pytest-runner-native"
-DEPENDS += "python3-wheel-native"
 
 inherit python_setuptools_build_meta systemd
 
